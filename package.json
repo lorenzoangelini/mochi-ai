@@ -1,0 +1,29 @@
+{
+  "name": "mochi-ai",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/scheduler.ts",
+    "graph:auth-url": "npm run build && node dist/mail-fetcher.js auth-url",
+    "graph:exchange": "npm run build && node dist/mail-fetcher.js exchange",
+    "graph:list": "npm run build && node dist/mail-fetcher.js list",
+    "build": "tsc",
+    "start": "node dist/scheduler.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.7.0",
+    "tsx": "^4.21.1",
+    "typescript": "^6.0.3"
+  }
+}
